@@ -1,0 +1,33 @@
+{
+  "address": "hGkdFupXzVK3pj9VhHze4RAHxYKc1Lo4x1vhqtPLGHe",
+  "metadata": {
+    "name": "spl_vault",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Solana program"
+  },
+  "instructions": [
+    {
+      "name": "initialize",
+      "discriminator": [],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "deposit",
+      "discriminator": [],
+      "accounts": [],
+      "args": []
+    },
+    {
+      "name": "withdraw",
+      "discriminator": [],
+      "accounts": [],
+      "args": []
+    }
+  ],
+  "accounts": [],
+  "events": [],
+  "errors": [],
+  "types": []
+}
